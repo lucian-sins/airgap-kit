@@ -1,1 +1,14 @@
-﻿[]
+﻿[
+    {
+        "name":  "curl",
+        "version":  "8.24.0-1",
+        "platform":  "windows-x64-cygwin",
+        "category":  "installer",
+        "file":  "installers/curl-8.24.0-1-x86_64.tar.xz",
+        "sha256":  "10eb7df6e27f4f4852207c382112f1f5c64c96a367a4f6b653d2a899870ae036",
+        "source":  "https://ftp.jaist.ac.jp/pub/cygwin/x86_64/release/curl/curl-8.24.0-1-x86_64.tar.xz",
+        "license":  "curl",
+        "added":  "2026-12-15",
+        "notes":  "Cygwin x86_64 package; depends on cygwin, libcurl4, zlib0"
+    }
+]
